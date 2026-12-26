@@ -1,25 +1,26 @@
 # AATC-Laboratory
-The unofficial code notebook for Purdue University's Acoustics and Audio Technology Club.
+The unofficial code repo for Purdue University's Acoustics and Audio Technology Club.
 
 Hello BoilerMakers!
 
 Here are the rules:
 
-1. Please keep your stuff in your directory (folder). The exceptions to this rule are group directories (e.g. "Tutorials") which are open to all.
-2. Upload stuff which is relevant to the projects we pursue.
-3. Do not upload code that cannot compile.
-4. Make sure to ask someone first before editing their stuff.
-5. Label your commits appropriately.
-6. If you need a new directory in main (AATC-Laboratory), please ask the maintainer first.
-7. To qualify as a tutorial, your code must be both functional and well explained with comments.
-8. Slop (unedited, poorly understood AI code) is banned. (who do you think we are, CS Majors?)
+1. Personal work goes into your personal directory, group work goes into group directories (e.g. "Tutorials").
+2. Upload stuff that is relevant to our projects.
+3. Try to make sure your stuff is cross-compatible (Mac and Windows). If you can't let us know.
+4. Only upload what a peer would need to replicate your work, usually just the source folder and a few trinkets.
+5. Make sure to ask the owner of a repo for permission to change their files.
+6. If you need a new main directory, please ask the maintainer first.
+7. To be a tutorial, code must be 100% functional, cross-platform compatible, and well explained with comments.
+8. Unedited, poorly understood AI-generated code is banned.
 
-Remember: This is not a scratchpad. If you've ever done formal research before, think of this as a laboratory notebook. Everything here should be reproducible on someone else's machine.
+*Think of this repo as a (good) lab notebook. Everything here should be reproducible on someone else's machine*
 
-Do Code, Have Fun!
+Good Luck, and Have Fun!
 
 The maintainer of this repo is [Russell Meziere, Jr.] 
-Contact the maintainer at: [My Discord or sensei.lotter@gmail.com]
+Contact the maintainer at: [Discord] or [sensei.lotter@gmail.com]
+
 
 
 "I hate this damn machine
