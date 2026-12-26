@@ -7,7 +7,7 @@ Here are the rules:
 
 1. Personal work goes into your personal directory, group work goes into group directories (e.g. "Tutorials").
 2. Upload stuff that is relevant to our projects.
-3. Try to make sure your stuff is cross-compatible (Mac and Windows). If you can't let us know.
+3. Try to make sure your stuff is cross-platform compatible (Mac and Windows). If you can't let us know.
 4. Only upload what a peer would need to replicate your work, usually just the source folder and a few trinkets.
 5. Make sure to ask the owner of a repo for permission to change their files.
 6. If you need a new main directory, please ask the maintainer first.
